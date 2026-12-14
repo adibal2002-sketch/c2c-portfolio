@@ -37,9 +37,8 @@
     .icon{font-size:25px;color:var(--cyan)}.card h3{margin:10px 0 5px}.card p{margin:0;color:var(--muted);font-size:14px}
     .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .project{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#101735}
-    .projectart{height:145px;padding:20px;display:flex;align-items:end;font-size:27px;font-weight:900;letter-spacing:-.04em;background:linear-gradient(135deg,#123b58,#27165a 65%,#11152d)}
-    .project:nth-child(2) .projectart{background:linear-gradient(135deg,#42204f,#111b3a 65%,#0d4251)}
-    .project:nth-child(3) .projectart{background:linear-gradient(135deg,#49315e,#172b4b 65%,#0b4b50)}
+    .projectart{height:190px;overflow:hidden;background:#0c142b}.projectart img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}.projectart.fallback{padding:20px;display:flex;align-items:end;font-size:27px;font-weight:900;letter-spacing:-.04em;background:linear-gradient(135deg,#123b58,#27165a 65%,#11152d)}
+    .project:nth-child(2) .projectart{background:#100d1a}
     .projectbody{padding:18px}.projectbody p{color:var(--muted);font-size:14px;margin:6px 0 12px}.tag{display:inline-block;font-size:11px;color:var(--cyan);border:1px solid #32e6f244;border-radius:30px;padding:4px 9px}
     .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pricecard{padding:22px;border-radius:20px;border:1px solid var(--line);background:#101735}.amount{font-size:28px;font-weight:900;color:var(--cyan)}.pricecard p,.pricecard li{color:var(--muted);font-size:14px}.pricecard ul{padding-left:18px}
     .contact{padding:34px;border-radius:26px;border:1px solid #32e6f255;background:linear-gradient(120deg,#10294a,#211347);display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -85,11 +84,26 @@
   </div></section>
 
   <section id="work"><div class="wrap">
-    <div class="sectionhead"><div class="eyebrow">Selected work & concepts</div><h2>A look at projects and ideas.</h2><p>Project descriptions are identified by their current status; more live demos can be added as they are ready.</p></div>
+    <div class="sectionhead"><div class="eyebrow">Selected website projects</div><h2>A look at projects and ideas.</h2><p>A selection of live websites. Mobile app development is also available as a C2C service.</p></div>
     <div class="projects">
-      <article class="project"><div class="projectart">CIDI</div><div class="projectbody"><h3>Confederation of Indian Dalit Industry</h3><p>Institutional website project featuring organisational information and digital content.</p><span class="tag">Live website</span><p><a href="https://cidi.co.in" target="_blank" rel="noopener">Visit cidi.co.in ↗</a></p></div></article>
-      <article class="project"><div class="projectart">ELEMENTS VFX</div><div class="projectbody"><h3>Elements VFX</h3><p>Creative studio website project. Add the public website link and final screenshots when approved for display.</p><span class="tag">Website project</span></div></article>
-      <article class="project"><div class="projectart">MAARGA</div><div class="projectbody"><h3>MAARGA – Spiritual Guidance</h3><p>Mobile app concept for exploring dharmic guidance in English, Telugu and Hindi.</p><span class="tag">App concept</span></div></article>
+      <article class="project">
+        <div class="projectart"><img src="assets/cidi-website.webp" alt="Screenshot of the CIDI institutional website"></div>
+        <div class="projectbody">
+          <h3>CIDI – Confederation of Indian Dalit Industry</h3>
+          <p>Institutional website with organisational information, initiatives, events, media and digital content.</p>
+          <span class="tag">Live website</span>
+          <p><a href="https://cidi.co.in" target="_blank" rel="noopener">Visit cidi.co.in ↗</a></p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="projectart"><img src="assets/elements-vfx-website.webp" alt="Screenshot of the Elements VFX website"></div>
+        <div class="projectbody">
+          <h3>Elements VFX</h3>
+          <p>Creative studio website showcasing visual-effects work and cinematic production imagery.</p>
+          <span class="tag">Live website</span>
+          <p><a href="https://elements-vfx.com" target="_blank" rel="noopener">Visit elements-vfx.com ↗</a></p>
+        </div>
+      </article>
     </div>
   </div></section>
 
