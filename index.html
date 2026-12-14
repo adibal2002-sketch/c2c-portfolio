@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Creative 2 Creations — websites, mobile apps and digital solutions in Hyderabad. Projects start from ₹10,000.">
+  <meta name="theme-color" content="#080b20">
+  <title>Creative 2 Creations | Websites • Apps • Digital Solutions</title>
+  <style>
+    :root{--bg:#080b20;--panel:#101735;--line:rgba(143,160,255,.2);--text:#f5f7ff;--muted:#b8c1e3;--cyan:#32e6f2;--violet:#a879ff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#25145c 0,transparent 34%),radial-gradient(ellipse at 0% 35%,#092d51 0,transparent 28%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,32,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.mark{font-size:25px;font-weight:950;letter-spacing:-.08em;background:linear-gradient(120deg,var(--cyan),var(--violet));color:transparent;background-clip:text}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.28em}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;font-weight:800;background:linear-gradient(110deg,var(--cyan),#8d8bff);color:#061026;box-shadow:0 8px 30px #28dce633}
+    .btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text);box-shadow:none}
+    .hero{padding:86px 0 72px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
+    .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.25em;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-.055em;margin:16px 0}
+    .gradient{background:linear-gradient(100deg,#fff 5%,#bba5ff 55%,var(--cyan));color:transparent;background-clip:text}
+    .lead{font-size:19px;color:var(--muted);max-width:620px}
+    .price{display:inline-block;margin:22px 0;padding:13px 18px;border:1px solid #35e7f277;border-radius:15px;background:#10243d;color:var(--cyan);font-weight:900}
+    .price strong{font-size:28px;color:#fff}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+    .visual{min-height:350px;border:1px solid var(--line);border-radius:28px;padding:22px;background:linear-gradient(145deg,#17234d,#100e2d 65%,#07344a);box-shadow:0 30px 90px #0008;position:relative;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.7}
+    .visual:before{width:250px;height:250px;background:#7a4dff55;right:-65px;top:-75px}.visual:after{width:200px;height:200px;background:#00d9e755;left:-80px;bottom:-100px}
+    .screen{position:relative;z-index:1;border:1px solid #ffffff38;border-radius:18px;background:#080d24;padding:22px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+    .screenbar{display:flex;justify-content:space-between;color:#cbd5ff;font-size:12px}.screen h2{font-size:34px;line-height:1.08;max-width:330px}.screen p{color:#b8c1e3}
+    section{padding:62px 0}.sectionhead{margin-bottom:28px}.sectionhead h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:8px 0}.sectionhead p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{padding:22px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#121b3b,#0c122b);min-height:170px}
+    .icon{font-size:25px;color:var(--cyan)}.card h3{margin:10px 0 5px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#101735}
+    .projectart{height:145px;padding:20px;display:flex;align-items:end;font-size:27px;font-weight:900;letter-spacing:-.04em;background:linear-gradient(135deg,#123b58,#27165a 65%,#11152d)}
+    .project:nth-child(2) .projectart{background:linear-gradient(135deg,#42204f,#111b3a 65%,#0d4251)}
+    .project:nth-child(3) .projectart{background:linear-gradient(135deg,#49315e,#172b4b 65%,#0b4b50)}
+    .projectbody{padding:18px}.projectbody p{color:var(--muted);font-size:14px;margin:6px 0 12px}.tag{display:inline-block;font-size:11px;color:var(--cyan);border:1px solid #32e6f244;border-radius:30px;padding:4px 9px}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pricecard{padding:22px;border-radius:20px;border:1px solid var(--line);background:#101735}.amount{font-size:28px;font-weight:900;color:var(--cyan)}.pricecard p,.pricecard li{color:var(--muted);font-size:14px}.pricecard ul{padding-left:18px}
+    .contact{padding:34px;border-radius:26px;border:1px solid #32e6f255;background:linear-gradient(120deg,#10294a,#211347);display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .contact h2{font-size:34px;line-height:1.1;margin:0 0 8px}.contact p{margin:0;color:var(--muted)}
+    footer{padding:30px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:60px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:58px}.grid,.projects,.pricing{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+    @media(max-width:560px){.grid,.projects,.pricing{grid-template-columns:1fr}.contact{display:block}.contact .btn{margin-top:18px}.visual{min-height:300px}.screen{min-height:255px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#top"><span class="mark">C2C</span><span>CREATIVE 2 CREATIONS<small>WEB • APP • DIGITAL</small></span></a>
+  <div class="navlinks"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="https://wa.me/918977053888?text=Hi%20C2C%2C%20I%20would%20like%20to%20discuss%20a%20project.">Let's Talk</a>
+</nav></div></header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Digital experiences that move business forward</div>
+      <h1>Build your <span class="gradient">digital presence.</span></h1>
+      <p class="lead">Professional websites, mobile app solutions and custom digital experiences for businesses, organisations and growing brands.</p>
+      <div class="price">PROJECTS START FROM <strong>₹10,000</strong> ONWARDS</div>
+      <div class="actions"><a class="btn" href="https://wa.me/918977053888?text=Hi%20C2C%2C%20please%20share%20your%20website%20and%20app%20development%20packages.">Get a Free Discussion</a><a class="btn secondary" href="#work">Explore Our Work</a></div>
+    </div>
+    <div class="visual"><div class="screen">
+      <div class="screenbar"><b>C2C / DIGITAL STUDIO</b><span>WEB&nbsp; • &nbsp;APP&nbsp; • &nbsp;DESIGN</span></div>
+      <div><div class="eyebrow">Your idea, brought online</div><h2>Design. Develop. <span class="gradient">Deliver.</span></h2><p>Responsive websites and useful digital products, shaped around your goals.</p></div>
+      <div class="screenbar"><span>HYDERABAD, INDIA</span><span>CREATIVE 2 CREATIONS</span></div>
+    </div></div>
+  </div>
+
+  <section id="services"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">What we do</div><h2>Digital services for every stage.</h2><p>Start with a simple website and grow into a complete digital platform.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">▣</div><h3>Website Design & Development</h3><p>Responsive business, portfolio and corporate websites.</p></article>
+      <article class="card"><div class="icon">▯</div><h3>Mobile App Development</h3><p>Android and iOS app planning and development solutions.</p></article>
+      <article class="card"><div class="icon">▤</div><h3>E-commerce Solutions</h3><p>Product catalogues, shopping experiences and online stores.</p></article>
+      <article class="card"><div class="icon">⌘</div><h3>Custom Web Applications</h3><p>Portals, dashboards, registration and management systems.</p></article>
+      <article class="card"><div class="icon">↻</div><h3>Redesign & Maintenance</h3><p>Refresh existing websites and keep them updated.</p></article>
+      <article class="card"><div class="icon">⌁</div><h3>Digital Setup & SEO</h3><p>Search-friendly foundations and essential business integrations.</p></article>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Selected work & concepts</div><h2>A look at projects and ideas.</h2><p>Project descriptions are identified by their current status; more live demos can be added as they are ready.</p></div>
+    <div class="projects">
+      <article class="project"><div class="projectart">CIDI</div><div class="projectbody"><h3>Confederation of Indian Dalit Industry</h3><p>Institutional website project featuring organisational information and digital content.</p><span class="tag">Live website</span><p><a href="https://cidi.co.in" target="_blank" rel="noopener">Visit cidi.co.in ↗</a></p></div></article>
+      <article class="project"><div class="projectart">ELEMENTS VFX</div><div class="projectbody"><h3>Elements VFX</h3><p>Creative studio website project. Add the public website link and final screenshots when approved for display.</p><span class="tag">Website project</span></div></article>
+      <article class="project"><div class="projectart">MAARGA</div><div class="projectbody"><h3>MAARGA – Spiritual Guidance</h3><p>Mobile app concept for exploring dharmic guidance in English, Telugu and Hindi.</p><span class="tag">App concept</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="pricing"><div class="wrap">
+    <div class="sectionhead"><div class="eyebrow">Transparent starting prices</div><h2>Choose a starting point.</h2><p>Final pricing depends on pages, features, content and integrations. Third-party costs, domain and hosting are separate where applicable.</p></div>
+    <div class="pricing">
+      <article class="pricecard"><h3>Starter Website</h3><div class="amount">₹10,000+</div><p>For individuals and small businesses.</p><ul><li>Basic responsive pages</li><li>Contact and WhatsApp links</li><li>Essential setup</li></ul></article>
+      <article class="pricecard"><h3>Business Website</h3><div class="amount">₹15,000+</div><p>For growing businesses and professionals.</p><ul><li>Multi-page website</li><li>Services and portfolio</li><li>Enquiry form integration</li></ul></article>
+      <article class="pricecard"><h3>Custom Solutions</h3><div class="amount">Quote-based</div><p>For advanced websites and apps.</p><ul><li>E-commerce and portals</li><li>Custom dashboards</li><li>Mobile app projects</li></ul></article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contact">
+    <div><div class="eyebrow">Let's create something useful</div><h2>Have an idea? Let's build it.</h2><p>Talk to Creative 2 Creations about your website or app project.</p><p style="margin-top:10px"><b>WhatsApp: 8977053888</b> · Hyderabad, India</p></div>
+    <a class="btn" href="https://wa.me/918977053888?text=Hi%20C2C%2C%20I%20have%20a%20project%20enquiry.">Chat on WhatsApp ↗</a>
+  </div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Creative 2 Creations (C2C). All rights reserved. · Websites • Apps • Digital Solutions</div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
